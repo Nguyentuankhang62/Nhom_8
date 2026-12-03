@@ -1,4 +1,4 @@
-"""Module Kết nối Mạng phía Client."""
+"""Module Kết nối Mạng phía Client [Nguyễn Thái Lộc]."""
 
 from .tcp_client import TCPClient
 

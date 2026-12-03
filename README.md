@@ -65,7 +65,7 @@ Dự án được quy hoạch theo mô hình **Lập trình Hướng đối tư�
 my-downloader-project/
 │
 ├── Code/                                # Thư mục chứa toàn bộ mã nguồn ứng dụng
-│   ├── client/                          # Module Kết nối Mạng phía Client
+│   ├── client/                          # Module Kết nối Mạng phía Client [Nguyễn Thái Lộc]
 │   │   ├── __init__.py
 │   │   └── tcp_client.py                # Class TCPClient: Xử lý Socket Client kết nối & gửi/nhận byte
 │   │
@@ -84,7 +84,7 @@ my-downloader-project/
 │   │   ├── __init__.py
 │   │   └── queue_manager.py             # Class DownloadQueueManager: Quản lý hàng đợi và giới hạn Concurrency
 │   │
-│   ├── download/                        # Module Quản lý Tác vụ Tải xuống [Chức năng Lõi]
+│   ├── download/                        # Module Quản lý Tác vụ Tải xuống [Nguyễn Tuấn Khang]
 │   │   ├── __init__.py
 │   │   ├── download_manager.py          # Class DownloadManager: Điều phối quá trình tải tệp
 │   │   └── download_task.py             # Class DownloadTask: Đại diện cho từng đối tượng tệp đang tải
@@ -250,8 +250,8 @@ Bảng phân công trách nhiệm nhiệm vụ 6 thành viên trong nhóm:
 
 | STT | Họ và Tên | Vai Trò | Phụ Trách Module Code | Phụ Trách Tài Liệu (Docs) |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | **Nguyễn Thái Lộc** | Nhóm trưởng / Core Server | `Code/server/`, `main.py` | Architecture & Protocol Spec |
-| 2 | **Nguyễn Tuấn Khang** | Client GUI | `Code/gui/` | User Manual & UX/UI Screenshots |
+| 1 | **Nguyễn Thái Lộc** | Nhóm trưởng / Core Server & Client | `Code/server/`, `Code/client/`, `main.py` | Architecture & Protocol Spec |
+| 2 | **Nguyễn Tuấn Khang** | Client GUI & Download | `Code/gui/`, `Code/download/` | User Manual & UX/UI Screenshots |
 | 3 | **Trần Quốc Bảo** | Queue Manager | `Code/queue_mgr/` | Queue & Multi-threading Design |
 | 4 | **Nguyễn Văn Việt** | File Manager | `Code/storage/` | File Management & Overwrite Spec |
 | 5 | **Lê Tiến Đạt** | Metrics & Error Handling | `Code/utils/` | Error Handling & Speed Metrics |
@@ -261,4 +261,4 @@ Bảng phân công trách nhiệm nhiệm vụ 6 thành viên trong nhóm:
 
 ## 14. Video Demo Sản Phẩm
 
-* **Video Demo YouTube (Nhóm 8 – UDM_11):** `[Đang cập nhật link YouTube sau khi ghép hoàn tất]`
+* **Video Demo YouTube (Nhóm 8 – UDM_11):** [Xem Video Demo trên YouTube](https://youtu.be/b6n_5ho-5cs?si=Spd9MBp8KBebHX5B)
